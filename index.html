@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHAYDAM</title>
+<link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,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">
+<style>
+  :root{
+    --panel:#ffffff;
+    --line:#e2e8f0;
+    --text:#0f172a;
+    --muted:#64748b;
+    --brand:#0ea5e9;
+    --brand-dark:#0369a1;
+    --teal:#14b8a6;
+    --ok:#16a34a;
+    --warn:#f59e0b;
+    --danger:#dc2626;
+    --soft:#f1f5f9;
+    --wa:#25d366;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family:"Segoe UI",Tahoma,Arial,sans-serif;
+    background:linear-gradient(180deg,#f8fafc 0%,#eaeff6 100%);
+    color:var(--text);
+    min-height:100vh;
+    padding-bottom:40px;
+  }
+  .wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+
+  /* شريط علوي */
+  .topbar{
+    background:#fff;border-bottom:1px solid var(--line);
+    position:sticky;top:0;z-index:40;
+    box-shadow:0 2px 12px rgba(15,23,42,.05);
+  }
+  .topbar-in{
+    max-width:1180px;margin:0 auto;padding:12px 16px;
+    display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+  }
+  .logo{
+    width:42px;height:42px;border-radius:12px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--teal));
+    display:flex;align-items:center;justify-content:center;font-size:20px;color:#fff;
+  }
+  .brandbox{flex:1 1 auto;min-width:150px}
+  .logo img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+  .heroLogo{width:132px;height:132px;border-radius:22px;box-shadow:0 12px 26px rgba(0,0,0,.22);margin-bottom:16px;display:block}
+  .brandbox b{display:block;font-size:16px}
+  .brandbox span{font-size:12px;color:var(--muted)}
+  .switch{display:flex;gap:6px;background:var(--soft);padding:5px;border-radius:12px;border:1px solid var(--line)}
+  .switch button{
+    border:0;background:transparent;color:#475569;font-weight:700;font-size:13px;
+    padding:8px 14px;border-radius:9px;cursor:pointer;
+  }
+  .switch button.on{background:var(--brand);color:#fff;box-shadow:0 3px 10px rgba(14,165,233,.35)}
+
+  /* عام */
+  .card{
+    background:var(--panel);border:1px solid var(--line);border-radius:16px;
+    padding:18px;margin-top:16px;box-shadow:0 2px 10px rgba(15,23,42,.04);
+  }
+  .card h2{margin:0 0 14px;font-size:16px}
+  .hide{display:none!important}
+  label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px;font-weight:700}
+  input,select,textarea,button{font-family:inherit;font-size:14px}
+  input,select,textarea{
+    width:100%;padding:11px 13px;border:1px solid var(--line);
+    border-radius:11px;background:#fff;color:var(--text);outline:none;
+  }
+  input:focus,select:focus,textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(14,165,233,.15)}
+  textarea{min-height:110px;resize:vertical;line-height:1.8}
+  button{transition:.15s}
+  .btn{
+    border:0;border-radius:11px;padding:12px 18px;cursor:pointer;
+    background:var(--brand);color:#fff;font-weight:800;
+  }
+  .btn:hover{background:var(--brand-dark)}
+  .btn:disabled{opacity:.6;cursor:not-allowed}
+  .btn.wa{background:var(--wa);color:#04402a}
+  .btn.wa:hover{background:#1eb85a}
+  .btn.ghost{background:var(--soft);color:#334155;border:1px solid var(--line)}
+  .btn.ghost:hover{background:#e2e8f0}
+  .btn.ok{background:var(--ok)}
+  .btn.bad{background:var(--danger)}
+  .btn.tiny{padding:6px 10px;font-size:12px;border-radius:9px}
+  .btn.block{width:100%}
+  .grid{display:grid;gap:14px}
+  .g2{grid-template-columns:1fr 1fr}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+  .g-stats{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+  .hint{font-size:12px;color:var(--muted);line-height:1.7;margin-top:8px}
+  .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .grow{flex:1 1 200px}
+
+  /* واجهة الزبون */
+  .hero{
+    background:linear-gradient(135deg,#0ea5e9,#0d9488);color:#fff;
+    border-radius:18px;padding:24px;margin-top:16px;
+    box-shadow:0 12px 28px rgba(13,148,136,.25);
+  }
+  .hero h1{margin:0 0 8px;font-size:24px}
+  .hero p{margin:0;font-size:14px;opacity:.95;line-height:1.8}
+  .hero .pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+  .pill{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700}
+
+  .sizes{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}
+  .size-card{
+    border:2px solid var(--line);background:#fff;border-radius:14px;
+    padding:14px 10px;text-align:center;cursor:pointer;user-select:none;
+  }
+  .size-card b{display:block;font-size:20px;color:#0f172a}
+  .size-card span{font-size:11px;color:var(--muted);font-weight:700}
+  .size-card:hover{border-color:#bae6fd;background:#f8fdff}
+  .size-card.on{border-color:var(--brand);background:#e0f2fe;box-shadow:0 4px 12px rgba(14,165,233,.2)}
+  .size-card.on b{color:var(--brand-dark)}
+
+  .phone-row{display:flex;gap:8px}
+  .phone-row select{flex:0 0 auto;width:auto;min-width:106px;font-weight:800}
+  .phone-row input{flex:1 1 auto;min-width:0}
+
+  .pricebox{
+    margin-top:16px;background:#f0f9ff;border:1px solid #bae6fd;border-radius:14px;
+    padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;
+  }
+  .pricebox .unit{font-size:13px;color:#0369a1;font-weight:700}
+  .pricebox .sum{font-size:22px;font-weight:900;color:#0c4a6e}
+  .pricebox .old{font-size:14px;color:#dc2626;text-decoration:line-through;font-weight:700}
+  .pricebox .save,.save{background:#dcfce7;color:#166534;font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;display:inline-block}
+  .pricebox .promo{font-size:12px;color:#0369a1;font-weight:700}
+  .pricebox .pblock{text-align:left}
+  .pricebox .plabel{font-size:12px;color:var(--muted);font-weight:700}
+  .pricebox .profit{font-size:19px;font-weight:900;color:#15803d}
+  .pricebox.loss .profit{color:var(--danger)}
+
+  .money{font-weight:800;color:#0c4a6e;white-space:nowrap}
+  .sale{font-weight:900;color:var(--ok)}
+  .prof{font-weight:800;color:#15803d;white-space:nowrap}
+  .prof.neg{color:var(--danger)}
+
+  .qty{display:flex;align-items:center;gap:10px;max-width:190px}
+  .qty button{
+    width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+    background:#fff;font-size:20px;font-weight:800;color:var(--brand-dark);cursor:pointer;
+  }
+  .qty button:hover{background:var(--soft)}
+  .qty input{text-align:center;font-weight:800;font-size:16px;height:44px}
+
+  .emb-box{margin-top:6px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px}
+  .emb-toggle{display:flex;align-items:center;gap:9px;margin:0;cursor:pointer;font-weight:800;font-size:13px}
+  .emb-toggle input{width:auto;height:18px;accent-color:var(--brand)}
+
+  .success{
+    background:#ecfdf5;border:1px solid #a7f3d0;border-radius:16px;padding:20px;margin-top:16px;
+  }
+  .success h3{margin:0 0 10px;color:#065f46;font-size:18px}
+  .receipt{background:#fff;border:1px dashed #6ee7b7;border-radius:12px;padding:14px;margin:12px 0;font-size:14px;line-height:2}
+  .receipt b{color:var(--brand-dark)}
+
+  /* لوحة البزنس */
+  .stat{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
+  .stat b{display:block;font-size:24px;color:var(--brand-dark)}
+  .stat span{font-size:12px;color:var(--muted);font-weight:700}
+
+  .tablebox{overflow-x:auto;border-radius:14px;border:1px solid var(--line)}
+  table{width:100%;border-collapse:collapse;min-width:1180px;background:#fff}
+  th,td{padding:11px 12px;text-align:right;font-size:13px;border-bottom:1px solid var(--line);vertical-align:middle}
+  th{background:#f8fafc;color:#475569;font-size:12px;white-space:nowrap}
+  tbody tr:hover{background:#f8fbff}
+  .badge{display:inline-block;padding:3px 10px;border-radius:999px;font-weight:800;font-size:12px;background:#e0f2fe;color:#0369a1}
+  .badge.s-new{background:#fef3c7;color:#92400e}
+  .badge.s-confirmed{background:#dbeafe;color:#1d4ed8}
+  .badge.s-delivered{background:#dcfce7;color:#166534}
+  .badge.s-cancelled{background:#fee2e2;color:#991b1b}
+  .src{font-size:11px;color:var(--muted)}
+  .empty{padding:30px;text-align:center;color:var(--muted);font-size:14px}
+
+  /* قفل الدخول */
+  .lock{max-width:380px;margin:60px auto;text-align:center}
+  .lock .logo{margin:0 auto 16px;width:60px;height:60px;font-size:26px;border-radius:18px}
+  .pin-input{text-align:center;letter-spacing:10px;font-size:22px;font-weight:800;direction:ltr}
+
+  /* نافذة منبثقة */
+  .overlay{
+    position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:60;
+    display:flex;align-items:center;justify-content:center;padding:16px;
+  }
+  .modal{background:#fff;border-radius:18px;padding:20px;max-width:560px;width:100%;max-height:92vh;overflow:auto}
+
+  .toast{
+    position:fixed;bottom:24px;inset-inline-start:50%;transform:translateX(50%);
+    background:#0f172a;color:#fff;padding:12px 22px;border-radius:999px;
+    font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:99;
+  }
+  .toast.show{opacity:1;bottom:34px}
+
+  .divider{height:1px;background:var(--line);margin:18px 0}
+  @media(max-width:760px){
+    .g2{grid-template-columns:1fr}
+    .hero h1{font-size:20px}
+  }
+  @media print{
+    .topbar,.no-print{display:none!important}
+    body{background:#fff;padding:0}
+    .card{border:0;box-shadow:none;padding:0;margin:0}
+    .hide{display:none!important}
+  }
+</style>
+</head>
+<body>
+
+<!-- شريط علوي -->
+<div class="topbar no-print">
+  <div class="topbar-in">
+    <div class="logo"><img src="data:image/jpeg;base64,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" alt="SHAYDAM"></div>
+    <div class="brandbox">
+      <b id="topBiz">SHAYDAM</b>
+      <span>ملابس طبية · Medical Scrubs</span>
+    </div>
+    <div class="switch hide">
+      <button id="tabCustomer" class="on" onclick="switchView('customer')">🛍️ واجهة الزبون</button>
+      <button id="tabOwner" onclick="switchView('owner')">📊 واجهة البزنس</button>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <!-- ═══════════════ واجهة الزبون ═══════════════ -->
+  <section id="viewCustomer">
+
+    <div class="hero">
+      <img class="heroLogo" src="data:image/jpeg;base64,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" alt="SHAYDAM">
+      <h1 id="heroTitle">أهلاً وسهلاً 👋</h1>
+      <p>اطلب ملابسك الطبية بسهولة: اختر المقاس، حدّد العدد، واكتب اسمك ورقمك — وإحنا منتواصل معك للتأكيد والتسليم.</p>
+      <div class="pills">
+        <span class="pill">📏 مقاسات من S إلى XXL</span>
+        <span class="pill">🏫 الاستلام من الجامعة</span>
+        <span class="pill">💬 تأكيد فوري عبر واتساب</span>
+      </div>
+    </div>
+
+    <div class="card" id="orderFormCard">
+      <h2>🧾 نموذج الطلب</h2>
+
+      <label>1) اختر المقاس *</label>
+      <div class="sizes" id="sizeCards"></div>
+
+      <label style="margin-top:18px">2) نوع الكم *</label>
+      <div class="sizes" id="sleeveCards"></div>
+
+      <div class="grid g2" style="margin-top:18px">
+        <div>
+          <label>3) العدد *</label>
+          <div class="qty">
+            <button type="button" onclick="stepQty(-1)">−</button>
+            <input id="cQty" type="number" min="1" value="1" oninput="refreshQtyHint()" onchange="clampQty()">
+            <button type="button" onclick="stepQty(1)">+</button>
+          </div>
+        </div>
+        <div>
+          <label>&nbsp;</label>
+          <div class="hint" id="qtyHint">المجموع المطلوب: قطعة واحدة</div>
+        </div>
+      </div>
+
+      <label style="margin-top:18px">4) تطريز الاسم أو التصميم (اختياري)</label>
+      <div class="emb-box">
+        <label class="emb-toggle">
+          <input type="checkbox" id="cEmbOn" onchange="toggleEmb()">
+          <span>أضف تطريزاً — <b id="embPriceHint">—</b> للقطعة</span>
+        </label>
+        <div id="cEmbBox" class="hide" style="margin-top:10px">
+          <input id="cEmbName" placeholder="اكتب الاسم أو وصف التصميم (مثال: د. أحمد)" onkeydown="if(event.key==='Enter')submitCustomer()">
+        </div>
+      </div>
+
+      <div class="pricebox" id="priceBox"></div>
+
+      <div class="divider"></div>
+
+      <div class="grid g2">
+        <div>
+          <label>5) الاسم الكامل *</label>
+          <input id="cName" placeholder="مثال: أحمد محمود" onkeydown="if(event.key==='Enter')submitCustomer()">
+        </div>
+        <div>
+          <label>6) رقم الواتساب *</label>
+          <div class="phone-row">
+            <select id="cDial" title="مقدمة الوتساب">
+              <option value="970">+970 فلسطين</option>
+              <option value="972">+972 إسرائيل</option>
+            </select>
+            <input id="cPhone" inputmode="tel" placeholder="599 123 456" onkeydown="if(event.key==='Enter')submitCustomer()">
+          </div>
+        </div>
+        <div style="grid-column:1/-1">
+          <label>ملاحظات (اختياري)</label>
+          <input id="cNote" placeholder="مثال: تسليم مسائي / العنوان / لون معين" onkeydown="if(event.key==='Enter')submitCustomer()">
+        </div>
+      </div>
+
+      <button class="btn block" style="margin-top:16px" onclick="submitCustomer()">✅ إرسال الطلب</button>
+      <div class="hint">
+        بعد الإرسال يتفتح واتساب برسالة جاهزة؛ أرسلها لتصلك أكيد. رقم البزنس:
+        <b id="bizPhoneLabel" dir="ltr">غير محدد</b>
+      </div>
+    </div>
+
+    <!-- تأكيد الطلب -->
+    <div class="success hide" id="successCard">
+      <h3>🎉 تم استلام طلبك</h3>
+      <div class="receipt" id="receipt"></div>
+      <div class="tools">
+        <button class="btn wa" onclick="resendWA()">💬 إرسال عبر واتساب</button>
+        <button class="btn ghost" onclick="copyLast()">📋 نسخ نص الطلب</button>
+        <button class="btn ghost" onclick="newOrder()">➕ طلب جديد</button>
+      </div>
+    </div>
+
+    <!-- طلباتي على هذا الجهاز -->
+    <div class="card hide" id="myOrdersCard">
+      <h2>📦 طلباتي على هذا الجهاز</h2>
+      <div id="myOrdersList"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ واجهة البزنس ═══════════════ -->
+  <section id="viewOwner" class="hide">
+
+    <!-- قفل -->
+    <div class="card lock hide" id="lockBox">
+      <div class="logo">🔒</div>
+      <h2>واجهة صاحب البزنس</h2>
+      <p class="hint" style="margin-bottom:14px">أدخل رمز الدخول للمتابعة</p>
+      <input id="pinInput" class="pin-input" type="password" inputmode="numeric" maxlength="12"
+             placeholder="••••••" onkeydown="if(event.key==='Enter')unlockOwner()">
+      <button class="btn block" style="margin-top:12px" onclick="unlockOwner()">دخول</button>
+      <div class="hint" id="lockMsg">الرمز خاص بصاحب البزنس فقط.</div>
+      <button class="btn ghost tiny" style="margin-top:10px" onclick="showPinTool()">🔑 تغيير رمز الدخول</button>
+    </div>
+
+    <!-- مولّد رمز الدخول (متاح بلا رمز — لأنه ما بيغيّر شي إلا إذا عدّلت الملف بنفسك) -->
+    <div class="card lock hide" id="pinToolBox">
+      <div class="logo">🔑</div>
+      <h2>تغيير رمز دخول البزنس</h2>
+      <p class="hint" style="margin-bottom:14px">
+        اكتب الرمز الجديد واضغط «توليد»، بعدها انسخ السطر الناتج واستبدل سطر <b>PIN_LINE</b> داخل ملف
+        <b>index.html</b> على GitHub (زر ✏️ ثم Commit). هيك الرمز يتغيّر على كل الأجهزة فوراً.
+      </p>
+      <input id="newPin" class="pin-input" type="password" inputmode="numeric" maxlength="12"
+             placeholder="الرمز الجديد" onkeydown="if(event.key==='Enter')makePinLine()">
+      <button class="btn block" style="margin-top:12px" onclick="makePinLine()">توليد السطر</button>
+      <div id="pinLineOut"></div>
+      <button class="btn ghost tiny" style="margin-top:12px" onclick="hidePinTool()">رجوع للدخول</button>
+    </div>
+
+    <!-- لوحة التحكم -->
+    <div id="ownerDash" class="hide">
+
+      <div class="card">
+        <div class="tools" style="justify-content:space-between">
+          <h2 style="margin:0">📊 لوحة تحكم البزنس <span id="syncBadge" class="badge s-new">—</span></h2>
+          <div class="tools">
+            <button class="btn ok tiny" onclick="openOrderModal()">➕ طلب جديد</button>
+            <button class="btn ghost tiny" onclick="toggleSettings()">⚙️ الإعدادات</button>
+            <button class="btn ghost tiny" onclick="lockOwner()">🔒 خروج</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- الإعدادات -->
+      <div class="card hide" id="settingsCard">
+        <h2>⚙️ الإعدادات</h2>
+        <div class="hint" style="margin-bottom:12px">
+          أي تعديل هنا يُحفظ على السيرفر ويظهر على <b>جميع الأجهزة</b> (لوحة التحكم وأجهزة الزبائن) خلال لحظات.
+        </div>
+        <div class="grid g2">
+          <div>
+            <label>اسم البزنس</label>
+            <input id="setBiz">
+          </div>
+          <div>
+            <label>رقم واتساب البزنس (لاستقبال طلبات الزبائن)</label>
+            <input id="setOwnerPhone" inputmode="tel" placeholder="970599123456">
+          </div>
+          <div>
+            <label>كود الدولة لرقم البزنس</label>
+            <input id="setPrefix" placeholder="970">
+            <div class="hint">يُستخدم لرقم البزنس فقط. أرقام الزبائن يتحدد كودها من نموذج الطلب (+970 / +972).</div>
+          </div>
+          <div style="grid-column:1/-1">
+            <label>🔒 رمز دخول واجهة البزنس</label>
+            <div class="tools">
+              <button class="btn ghost tiny" onclick="showPinTool()">🔑 تغيير الرمز</button>
+              <span class="hint" style="margin:0">الرمز محفوظ مشفّراً داخل ملف <b>index.html</b> نفسه (مش بالإعدادات) — عن طريق «تغيير الرمز» تولّد سطراً جديداً تستبدل به سطر <b>PIN_LINE</b> بملفك على GitHub.</span>
+            </div>
+          </div>
+          <div>
+            <label>سعر القطعة — كم قصير (شيكل)</label>
+            <input id="setPrice" type="number" min="0" step="1" placeholder="100">
+          </div>
+          <div>
+            <label>سعر القطعة — كم طويل (شيكل)</label>
+            <input id="setPriceLong" type="number" min="0" step="1" placeholder="120">
+          </div>
+          <div>
+            <label>سعر التطريز للقطعة (شيكل)</label>
+            <input id="setEmbPrice" type="number" min="0" step="1" placeholder="20">
+            <div class="hint">يُحتسب لكل قطعة، ولا يشمله الخصم.</div>
+          </div>
+          <div>
+            <label>سعر الجملة — كم قصير (التكلفة) — شيكل</label>
+            <input id="setWholesaleShort" type="number" min="0" step="1" placeholder="60">
+            <div class="hint">عليه يُحسب الربح الصافي = المطلوب − (العدد × سعر الجملة).</div>
+          </div>
+          <div>
+            <label>سعر الجملة — كم طويل (التكلفة) — شيكل</label>
+            <input id="setWholesaleLong" type="number" min="0" step="1" placeholder="80">
+          </div>
+          <div>
+            <label>سعر الجملة للتطريز للقطعة (التكلفة) — شيكل</label>
+            <input id="setEmbWholesale" type="number" min="0" step="1" placeholder="0">
+            <div class="hint">تكلفة التطريز لكل قطعة، تُخصم من الربح فقط عند وجود تطريز.</div>
+          </div>
+          <div>
+            <label>نسبة الخصم % (لطلب قطعتين أو أكثر)</label>
+            <input id="setDiscount" type="number" min="0" max="90" step="1" placeholder="10">
+          </div>
+          <div>
+            <label>أقل عدد للخصم (قطعة)</label>
+            <input id="setDiscMin" type="number" min="2" step="1" placeholder="2">
+            <div class="hint">مثال: قطعة = 100 ₪، وقطعتين أو أكثر بخصم 10% = 180 ₪ للقطعتين.</div>
+          </div>
+          <div style="grid-column:1/-1">
+            <label>رسالة الزبون ← البزنس (الطلب الجديد)</label>
+            <textarea id="setTplOrder"></textarea>
+          </div>
+          <div style="grid-column:1/-1">
+            <label>رسالة البزنس ← الزبون (التأكيد)</label>
+            <textarea id="setTplReply"></textarea>
+          </div>
+        </div>
+        <div class="hint">
+          المتغيرات: <b>{name}</b> الاسم، <b>{phone}</b> الرقم، <b>{size}</b> المقاس، <b>{sleeve}</b> نوع الكم،
+          <b>{emb}</b> التطريز، <b>{qty}</b> العدد،
+          <b>{note}</b> الملاحظات، <b>{code}</b> رقم الطلب، <b>{biz}</b> اسم البزنس،
+          <b>{price}</b> سعر القطعة، <b>{total}</b> المجموع، <b>{saving}</b> مقدار الخصم.
+        </div>
+        <div class="tools" style="margin-top:14px">
+          <button class="btn ok" onclick="saveSettings()">💾 حفظ</button>
+          <button class="btn ghost" onclick="resetSettings()">استرجاع الافتراضي</button>
+        </div>
+      </div>
+
+      <!-- إحصائيات -->
+      <div class="card">
+        <h2>📈 الملخّص</h2>
+        <div class="grid g-stats" id="statsBox"></div>
+      </div>
+
+      <!-- الجدول -->
+      <div class="card">
+        <h2 class="no-print">📋 الطلبات</h2>
+        <div class="tools no-print" style="margin-bottom:12px">
+          <input id="search" class="grow" placeholder="🔍 بحث بالاسم، الرقم، أو رقم الطلب..." oninput="renderOwner()">
+          <select id="filterSize" style="max-width:150px" onchange="renderOwner()"></select>
+          <select id="filterStatus" style="max-width:150px" onchange="renderOwner()">
+            <option value="">كل الحالات</option>
+            <option value="جديد">جديد</option>
+            <option value="مؤكد">مؤكد</option>
+            <option value="تم التسليم">تم التسليم</option>
+            <option value="ملغي">ملغي</option>
+          </select>
+          <select id="sortBy" style="max-width:170px" onchange="renderOwner()">
+            <option value="new">الأحدث أولاً</option>
+            <option value="old">الأقدم أولاً</option>
+            <option value="name">الاسم (أ - ي)</option>
+            <option value="size">المقاس</option>
+          </select>
+          <button class="btn ghost" onclick="exportCSV()">📥 تصدير Excel/CSV</button>
+          <button class="btn ghost" onclick="window.print()">🖨️ طباعة</button>
+          <button class="btn bad" onclick="clearAll()">🗑️ حذف الكل</button>
+        </div>
+        <div class="tablebox">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>رقم الطلب</th>
+                <th>اسم الزبون</th>
+                <th>الرقم</th>
+                <th>المقاس</th>
+                <th>نوع الكم</th>
+                <th>التطريز</th>
+                <th>العدد</th>
+                <th>سعر القطعة</th>
+                <th>المجموع</th>
+                <th>الربح الصافي</th>
+                <th>الحالة</th>
+                <th>ملاحظات</th>
+                <th>التاريخ</th>
+                <th class="no-print">إجراءات</th>
+              </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+        <div class="empty hide" id="emptyMsg">لا يوجد طلبات بعد.</div>
+
+        <div class="divider no-print"></div>
+        <div class="tools no-print">
+          <button class="btn ghost" onclick="buildSummary()">🧾 توليد ملخّص المطلوب من الأحجام</button>
+          <button class="btn ghost" onclick="copySummary()">📋 نسخ الملخّص</button>
+        </div>
+        <textarea id="summaryOut" readonly style="margin-top:12px" placeholder="ملخّص الطلبات يظهر هنا..."></textarea>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- نافذة إضافة/تعديل طلب -->
+<div class="overlay hide" id="modalOverlay">
+  <div class="modal">
+    <h2 id="modalTitle" style="margin-top:0">➕ طلب جديد</h2>
+    <div class="grid g2">
+      <div>
+        <label>اسم الزبون *</label>
+        <input id="mName">
+      </div>
+      <div>
+        <label>رقم الزبون *</label>
+        <div class="phone-row">
+          <select id="mDial" title="مقدمة الوتساب">
+            <option value="970">+970</option>
+            <option value="972">+972</option>
+          </select>
+          <input id="mPhone" inputmode="tel">
+        </div>
+      </div>
+      <div>
+        <label>المقاس</label>
+        <select id="mSize"></select>
+      </div>
+      <div>
+        <label>نوع الكم</label>
+        <select id="mSleeve" onchange="syncModalPrice()"></select>
+      </div>
+      <div>
+        <label>العدد</label>
+        <input id="mQty" type="number" min="1" value="1" oninput="updateModalTotal()">
+      </div>
+      <div>
+        <label>سعر القطعة (شيكل)</label>
+        <input id="mPrice" type="number" min="0" step="1" oninput="updateModalTotal()">
+      </div>
+      <div style="grid-column:1/-1">
+        <label class="emb-toggle" style="color:var(--text)">
+          <input type="checkbox" id="mEmbOn" onchange="updateModalTotal()">
+          <span>تطريز الاسم / التصميم</span>
+        </label>
+      </div>
+      <div>
+        <label>نص التطريز (الاسم أو التصميم)</label>
+        <input id="mEmbName" oninput="updateModalTotal()" placeholder="مثال: د. أحمد">
+      </div>
+      <div>
+        <label>سعر التطريز للقطعة (شيكل)</label>
+        <input id="mEmbFee" type="number" min="0" step="1" oninput="updateModalTotal()">
+      </div>
+      <div>
+        <label>الحالة</label>
+        <select id="mStatus">
+          <option value="جديد">جديد</option>
+          <option value="مؤكد">مؤكد</option>
+          <option value="تم التسليم">تم التسليم</option>
+          <option value="ملغي">ملغي</option>
+        </select>
+      </div>
+      <div>
+        <label>ملاحظات</label>
+        <input id="mNote">
+      </div>
+    </div>
+    <div class="pricebox" id="modalTotal"></div>
+    <div class="tools" style="margin-top:16px;justify-content:flex-end">
+      <button class="btn ghost" onclick="closeModal()">إلغاء</button>
+      <button class="btn ok" onclick="saveModal()">💾 حفظ</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ═══════════ الثوابت ═══════════ */
+const SIZES = ["S","M","L","XL","XXL"];
+const SIZE_LABEL = {"S":"سمول","M":"متوسط","L":"كبير","XL":"كبير جداً","XXL":"XXL"};
+const SLEEVES = [{v:"short", t:"كم قصير", e:"👕"}, {v:"long", t:"كم طويل", e:"🧥"}];
+const STATUSES = ["جديد","مؤكد","تم التسليم","ملغي"];
+const STATUS_CLASS = {"جديد":"s-new","مؤكد":"s-confirmed","تم التسليم":"s-delivered","ملغي":"s-cancelled"};
+
+const KEY_ORDERS = "medClothes.orders.v1";
+const KEY_SET    = "medClothes.settings.v2";
+const KEY_MINE   = "medClothes.myOrders.v1";
+const KEY_UNLOCK = "medClothes.unlocked";
+
+/* ═══════════════════════════════════════════════════════════════
+   🌐 خادم المزامنة (Google Apps Script)
+   الصق هون رابط النشر اللي يطلع لك بعد Deploy (ينتهي بـ /exec).
+   بدون هذا الرابط، البيانات تنحفظ على هذا الجهاز فقط وما بتوصل لباقي الأجهزة.
+   الشرح الكامل + كود الخادم في ملف Code.gs
+   ═══════════════════════════════════════════════════════════════ */
+const API_URL = "https://script.google.com/macros/s/AKfycbwW1F9Tu1iyghTyq-KU1bwbp1YGUCHtVuAzlTqVBKnFqPLhK2N83gq6oK4zYDQ86krW/exec";
+
+/* الواجهة تُحدَّد من الرابط:
+   - رابط الزبون (العادي): يفتح واجهة الزبون فقط.
+   - رابط البزنس: نفس الرابط + ?admin=1  → يفتح لوحة البزنس (بعد رمز الدخول). */
+const IS_ADMIN = /[?&]admin=1/.test(location.search) || location.hash === "#admin";
+
+/* ═══════════════════════════════════════════════════════════════
+   🔒 رمز دخول واجهة البزنس — محفوظ هنا داخل الملف نفسه (مشفّر PBKDF2)
+   يعني نفس الرمز يشتغل على كل الأجهزة، وما حدا بيقدر يقرأه من الملف.
+   لتغييره: واجهة البزنس → «تغيير الرمز» → انسخ السطر الجديد
+   واستبدل السطر تحت فيه، وبعدها ارفع الملف على GitHub من جديد.
+   ═══════════════════════════════════════════════════════════════ */
+const PIN_LINE = { salt: "c8f6ba9fe26483de48b1c5734e9ff39a", iter: 200000, hash: "1201846952aab740561e320f769c9fb10f10598ea28875d952a363eb22539c7e" };
+
+function pbkdf2Hex(pin, salt, iter){
+  const enc = new TextEncoder();
+  return crypto.subtle
+    .importKey("raw", enc.encode(String(pin)), "PBKDF2", false, ["deriveBits"])
+    .then(k => crypto.subtle.deriveBits(
+      {name:"PBKDF2", salt: enc.encode(String(salt)), iterations: iter, hash:"SHA-256"}, k, 256))
+    .then(b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2,"0")).join(""));
+}
+function randSalt(){
+  const b = new Uint8Array(16);
+  crypto.getRandomValues(b);
+  return [...b].map(x => x.toString(16).padStart(2,"0")).join("");
+}
+
+const OLD_TPL_ORDER = "🛒 طلب جديد رقم {code}\n👤 الاسم: {name}\n📞 الرقم: {phone}\n📏 المقاس: {size}\n🔢 العدد: {qty}\n📝 ملاحظات: {note}";
+
+const DEFAULT_SET = {
+  biz: "SHAYDAM",
+  ownerPhone: "",
+  prefix: "970",
+  counter: 1,
+  price: 100,        /* سعر الكم القصير */
+  priceLong: 120,    /* سعر الكم الطويل */
+  embPrice: 20,      /* سعر التطريز للقطعة الواحدة */
+  wholesaleShort: 0, /* تكلفة الملابس — كم قصير */
+  wholesaleLong: 0,  /* تكلفة الملابس — كم طويل */
+  embWholesale: 0,   /* تكلفة التطريز للقطعة الواحدة */
+  discountPct: 10,
+  discountMin: 2,
+  tplOrder: "🛒 طلب جديد رقم {code}\n👤 الاسم: {name}\n📞 الرقم: {phone}\n📏 المقاس: {size}\n👕 النوع: {sleeve}\n🧵 التطريز: {emb}\n🔢 العدد: {qty}\n💰 سعر القطعة: {price}\n🧮 المجموع: {total}\n📝 ملاحظات: {note}",
+  tplReply: "مرحباً {name} 🌸\nمعك {biz}.\nتم تأكيد طلبك رقم {code}: ملابس طبية مقاس {size} — {sleeve}\n🧵 التطريز: {emb}\n🔢 العدد: {qty}\n🧮 المجموع المطلوب: {total}\nسنتواصل معك للتأكيد والتسليم، شكراً لثقتك!"
+};
+
+let orders = [];
+let settings = {...DEFAULT_SET};
+let myIds = [];
+let pickedSize = "M";
+let pickedSleeve = "short";
+let editingId = null;
+let lastWA = null;
+
+/* ═══════════ أدوات ═══════════ */
+function $(id){ return document.getElementById(id); }
+function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,7); }
+function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function today(){
+  const d = new Date();
+  return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+}
+function toast(msg){
+  const t = $("toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2000);
+}
+function labelOf(s){ return (SIZE_LABEL[s] ? SIZE_LABEL[s] + " (" + s + ")" : s); }
+function sleeveLabel(s){ return s === "long" ? "كم طويل" : "كم قصير"; }
+function sleevePrice(sleeve){ return sleeve === "long" ? (Number(settings.priceLong) || 0) : (Number(settings.price) || 0); }
+function embFeeOf(v){ return Math.max(0, Number(v != null && v !== "" ? v : settings.embPrice) || 0); }
+function phoneFull(o){ return o.dial ? "+" + o.dial + " " + o.phone : String(o.phone || ""); }
+
+/* الحساب: الملابس (عليها الخصم) + التطريز (لكل قطعة، بدون خصم) */
+function priceOf(price){ return Number(price != null && price !== "" ? price : settings.price) || 0; }
+function partsOf(qty, price, embFee){
+  const q  = Math.max(1, parseInt(qty,10) || 1);
+  const p  = priceOf(price);
+  const ef = embFeeOf(embFee);
+  const min = Math.max(2, parseInt(settings.discountMin,10) || 2);
+  const pct = Math.min(90, Math.max(0, Number(settings.discountPct) || 0));
+  const clothesRaw = q * p;
+  const clothes = q >= min ? Math.round(clothesRaw * (1 - pct / 100)) : clothesRaw;
+  const emb = ef * q;
+  return {q, p, ef, clothesRaw, clothes, emb, save: clothesRaw - clothes, total: clothes + emb};
+}
+function calcTotal(qty, price, embFee){ return partsOf(qty, price, embFee).total; }
+function savingOf(qty, price, embFee){ return partsOf(qty, price, embFee).save; }
+function fmt(n){ return Math.round(Number(n) || 0) + " ₪"; }
+
+/* سعر الجملة (التكلفة) والربح الصافي */
+function costOf(cost, sleeve){ return Number(cost != null && cost !== "" ? cost : (sleeve === "long" ? settings.wholesaleLong : settings.wholesaleShort)) || 0; }
+function embCostOf(){ return Math.max(0, Number(settings.embWholesale) || 0); }
+function profitOf(o){
+  const total = o.total != null ? o.total : calcTotal(o.qty, o.price, o.embFee);
+  const q = Math.max(1, parseInt(o.qty,10) || 1);
+  const hasEmb = (Number(o.embFee) > 0) || !!o.embName;
+  return Math.round(total - (q * costOf(o.cost, o.sleeve)) - (hasEmb ? q * embCostOf() : 0));
+}
+
+/* صندوق السعر (يُستخدم في واجهة الزبون والنافذة) */
+function priceBoxHTML(qty, price, cost, showProfit, embFee, sleeve){
+  const r = partsOf(qty, price, embFee);
+  const q = r.q;
+  const embCost = r.emb > 0 ? q * embCostOf() : 0;
+  const profit = r.total - (q * costOf(cost, sleeve)) - embCost;
+  const disc = Number(settings.discountPct) || 0;
+  const dmin = parseInt(settings.discountMin,10) || 2;
+  return `
+    <div>
+      <div class="unit">سعر القطعة (${sleeve ? sleeveLabel(sleeve) : "الملابس"}): ${fmt(r.p)}</div>
+      ${r.emb > 0 ? `<div class="unit">🧵 التطريز: ${fmt(r.ef)} للقطعة × ${q} = ${fmt(r.emb)}</div>` : ""}
+      <div class="promo">${r.save > 0
+        ? "🎁 عرض: خصم " + disc + "% لطلب " + dmin + " قطع أو أكثر"
+        : "🎁 اطلب " + dmin + " قطع أو أكثر واحصل على خصم " + disc + "% (على الملابس)"}</div>
+    </div>
+    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+      ${r.save > 0 ? `<span class="old">${fmt(r.total + r.save)}</span>` : ""}
+      <span class="sum">${fmt(r.total)}</span>
+      ${r.save > 0 ? `<span class="save">وفّرت ${fmt(r.save)}</span>` : ""}
+    </div>
+    ${showProfit ? `
+    <div class="pblock">
+      <div class="plabel">سعر الجملة: ${fmt(costOf(cost, sleeve))} للقطعة · التكلفة الكلية: ${fmt(q * costOf(cost, sleeve))}</div>
+      ${embCost > 0 ? `<div class="plabel">تكلفة التطريز: ${fmt(embCostOf())} للقطعة · الإجمالي: ${fmt(embCost)}</div>` : ""}
+      <div class="profit">💰 الربح الصافي: ${fmt(profit)}</div>
+    </div>` : ""}`;
+}
+function waNumber(phone, dial){
+  let d = String(phone||"").replace(/[^\d]/g,"");
+  if(d.startsWith("00")) d = d.slice(2);
+  if(/^(970|972)/.test(d) && d.length > 9) d = d.slice(3);   // كود الدولة مكتوب أصلاً
+  else if(d.length >= 11) return d;                          // رقم دولي كامل
+  const p = String(dial || settings.prefix || "").replace(/[^\d]/g,"");
+  if(p && !d.startsWith(p)) d = p + d.replace(/^0+/,"");
+  return d;
+}
+function openWA(phone, text, dial){
+  const url = "https://wa.me/" + waNumber(phone, dial) + (text ? "?text=" + encodeURIComponent(text) : "");
+  window.open(url, "_blank");
+}
+function embText(o){
+  const fee = Math.max(0, Number(o.embFee) || 0);
+  if(fee <= 0 && !o.embName) return "لا يوجد";
+  const name = o.embName ? "«" + o.embName + "»" : "تصميم";
+  return fee > 0 ? name + " (+" + fmt(fee) + " للقطعة)" : name;
+}
+function fill(tpl, o){
+  const total = o.total != null ? o.total : calcTotal(o.qty, o.price, o.embFee);
+  return String(tpl||"")
+    .replace(/\{name\}/g, o.name || "")
+    .replace(/\{phone\}/g, phoneFull(o))
+    .replace(/\{size\}/g, labelOf(o.size))
+    .replace(/\{sleeve\}/g, sleeveLabel(o.sleeve))
+    .replace(/\{emb\}/g, embText(o))
+    .replace(/\{qty\}/g, o.qty || "")
+    .replace(/\{note\}/g, o.note || "-")
+    .replace(/\{code\}/g, o.code || "")
+    .replace(/\{biz\}/g, settings.biz || "")
+    .replace(/\{price\}/g, fmt(priceOf(o.price)))
+    .replace(/\{total\}/g, fmt(total))
+    .replace(/\{saving\}/g, fmt(savingOf(o.qty, o.price, o.embFee)));
+}
+
+/* ═══════════ التخزين ═══════════ */
+function normalizeOrder(o){
+  const qty = Number(o.qty) || 1;
+  const sleeve = o.sleeve === "long" ? "long" : "short";
+  const price = Number(o.price) || Number(settings.price) || 100;
+  return {
+    id: o.id || uid(),
+    code: o.code || "ORD-000",
+    name: o.name || "",
+    phone: String(o.phone == null ? "" : o.phone),
+    dial: String(o.dial || "").replace(/[^\d]/g,""),
+    size: SIZES.includes(o.size) ? o.size : "M",
+    sleeve,
+    qty,
+    price,
+    embFee: Math.max(0, Number(o.embFee) || 0),
+    embName: String(o.embName == null ? "" : o.embName).trim(),
+    total: Number(o.total) || calcTotal(qty, price, o.embFee),
+    cost: costOf(o.cost, o.sleeve),
+    note: o.note || "",
+    status: STATUSES.includes(o.status) ? o.status : "جديد",
+    source: o.source || "owner",
+    date: o.date || today(),
+    time: String(o.time == null ? "" : o.time)
+  };
+}
+function coerceSettings(s){
+  const out = Object.assign({}, DEFAULT_SET, s || {});
+  out.price       = Number(out.price) || 0;
+  out.priceLong   = Number(out.priceLong) || 0;
+  out.embPrice    = Number(out.embPrice) || 0;
+  out.wholesaleShort = Number(out.wholesaleShort) || 0;
+  out.wholesaleLong  = Number(out.wholesaleLong) || 0;
+  out.embWholesale = Number(out.embWholesale) || 0;
+  out.discountPct = Math.min(90, Math.max(0, Number(out.discountPct) || 0));
+  out.discountMin = Math.max(2, parseInt(out.discountMin,10) || 2);
+  out.counter     = parseInt(out.counter,10) || 1;
+  out.biz         = String(out.biz || "").trim() || DEFAULT_SET.biz;
+  if(out.biz === "ZT.Scrubs") out.biz = "SHAYDAM";   // ترحيل: الاسم القديم إلى الجديد
+  out.ownerPhone  = String(out.ownerPhone == null ? "" : out.ownerPhone).trim();
+  out.prefix      = String(out.prefix == null ? "" : out.prefix).trim();
+  if(!out.tplOrder) out.tplOrder = DEFAULT_SET.tplOrder;
+  if(!out.tplReply) out.tplReply = DEFAULT_SET.tplReply;
+  return out;
+}
+function load(){
+  try{ orders = JSON.parse(localStorage.getItem(KEY_ORDERS)) || []; }catch(e){ orders = []; }
+  let saved = {};
+  try{ saved = JSON.parse(localStorage.getItem(KEY_SET)) || {}; }catch(e){ saved = {}; }
+  if(saved.tplOrder === OLD_TPL_ORDER) saved.tplOrder = DEFAULT_SET.tplOrder;              // ترحيل القالب القديم
+  if(!saved.biz || saved.biz === "ملابس الشفاء الطبية") saved.biz = DEFAULT_SET.biz;        // الاسم الجديد للموقع
+  settings = coerceSettings(saved);
+  try{ myIds = JSON.parse(localStorage.getItem(KEY_MINE)) || []; }catch(e){ myIds = []; }
+  orders = orders.map(normalizeOrder);
+}
+function persist(){ localStorage.setItem(KEY_ORDERS, JSON.stringify(orders)); }
+function persistSet(){ localStorage.setItem(KEY_SET, JSON.stringify(settings)); }
+function persistMine(){ localStorage.setItem(KEY_MINE, JSON.stringify(myIds)); }
+
+/* ═══════════ المزامنة مع Google Sheets (خادم مركزي) ═══════════ */
+let _jsonpN = 0, serverReady = false, syncBusy = false, syncErr = false;
+
+/* طلب JSONP — يشتغل عبر كل الأجهزة بدون مشاكل CORS */
+function api(action, params){
+  return new Promise(function(resolve, reject){
+    if(!API_URL){ reject(new Error("no-api")); return; }
+    const cb = "__ztcb" + (++_jsonpN);
+    const s = document.createElement("script");
+    let t = null;
+    function cleanup(){
+      clearTimeout(t);
+      try{ delete window[cb]; }catch(e){ window[cb] = undefined; }
+      if(s.parentNode) s.parentNode.removeChild(s);
+    }
+    window[cb] = function(data){ cleanup(); resolve(data); };
+    let url = API_URL + "?action=" + encodeURIComponent(action) + "&callback=" + cb;
+    if(params) Object.keys(params).forEach(function(k){
+      url += "&" + encodeURIComponent(k) + "=" + encodeURIComponent(params[k]);
+    });
+    t = setTimeout(function(){ cleanup(); reject(new Error("timeout")); }, 25000);
+    s.onerror = function(){ cleanup(); reject(new Error("network")); };
+    s.src = url;
+    document.body.appendChild(s);
+  });
+}
+function settingsFocused(){
+  const card = $("settingsCard");
+  if(!card || card.classList.contains("hide")) return false;
+  const a = document.activeElement;
+  return !!(a && card.contains(a));
+}
+function renderSync(){
+  const el = $("syncBadge");
+  if(!el) return;
+  if(!API_URL){ el.textContent = "⚠️ المزامنة غير مربوطة"; el.className = "badge s-cancelled"; return; }
+  if(syncErr){ el.textContent = "⚠️ تعذّر الاتصال"; el.className = "badge s-cancelled"; return; }
+  if(syncBusy){ el.textContent = "⏳ مزامنة..."; el.className = "badge s-confirmed"; return; }
+  el.textContent = serverReady ? "✅ متصل ومُزامن" : "— انتظار الاتصال";
+  el.className = "badge " + (serverReady ? "s-delivered" : "s-new");
+}
+/* سحب كل البيانات من السيرفر (طلبات + إعدادات) وتحديث الشاشة */
+function pullState(){
+  if(!API_URL) return Promise.resolve(null);
+  syncBusy = true; renderSync();
+  return api("getState").then(function(res){
+    if(!res || !res.ok) throw new Error((res && res.error) || "bad-response");
+    settings = coerceSettings(res.settings);
+    orders = (res.orders || []).map(normalizeOrder).reverse();   // الأحدث أولاً
+    serverReady = true; syncErr = false;
+    persist(); persistSet();
+    if(!settingsFocused()) renderSettings();
+    refreshQtyHint();
+    renderOwner();
+    renderMyOrders();
+    return res;
+  }).catch(function(err){
+    syncErr = true;
+    throw err;
+  }).then(function(r){ syncBusy = false; renderSync(); return r; },
+          function(e){ syncBusy = false; renderSync(); throw e; });
+}
+/* دفعة تعديل للسيرفر */
+function push(action, params, quiet){
+  if(!API_URL) return Promise.reject(new Error("no-api"));
+  return api(action, params).then(function(res){
+    if(!res || !res.ok) throw new Error((res && res.error) || "bad-response");
+    return res;
+  }).catch(function(err){
+    syncErr = true; renderSync();
+    if(!quiet) toast("⚠️ تعذّرت المزامنة — انحفظ على هذا الجهاز فقط");
+    throw err;
+  });
+}
+/* تحديث دوري: طلبات جديدة + إعدادات محدّثة من أي جهاز */
+function startPolling(){
+  if(!API_URL) return;
+  setInterval(function(){
+    if(document.hidden) return;
+    pullState().catch(function(){});
+  }, 30000);
+  document.addEventListener("visibilitychange", function(){
+    if(!document.hidden) pullState().catch(function(){});
+  });
+}
+
+/* ═══════════ التنقل بين الواجهات ═══════════ */
+function switchView(v){
+  const owner = v === "owner";
+  $("viewCustomer").classList.toggle("hide", owner);
+  $("viewOwner").classList.toggle("hide", !owner);
+  $("tabCustomer").classList.toggle("on", !owner);
+  $("tabOwner").classList.toggle("on", owner);
+  window.scrollTo({top:0});
+  if(owner){
+    if(sessionStorage.getItem(KEY_UNLOCK) !== "1"){
+      $("lockBox").classList.remove("hide");
+      $("pinToolBox").classList.add("hide");
+      $("ownerDash").classList.add("hide");
+      setTimeout(() => $("pinInput").focus(), 100);
+    }else{
+      $("lockBox").classList.add("hide");
+      $("pinToolBox").classList.add("hide");
+      $("ownerDash").classList.remove("hide");
+      renderOwner();
+    }
+  }
+}
+let pinFails = 0, pinLockUntil = 0;
+function unlockOwner(){
+  const val = $("pinInput").value.trim();
+  const msg = $("lockMsg");
+  const now = Date.now();
+  if(now < pinLockUntil){
+    msg.innerHTML = "🔒 <b>محاولات كثيرة</b> — جرّب بعد " + Math.ceil((pinLockUntil - now)/1000) + " ثانية";
+    return;
+  }
+  if(!val){ msg.textContent = "اكتب الرمز أولاً"; return; }
+  msg.textContent = "⏳ جاري التحقق...";
+  pbkdf2Hex(val, PIN_LINE.salt, PIN_LINE.iter)
+    .then(h => {
+      if(h === PIN_LINE.hash){
+        pinFails = 0;
+        msg.textContent = "الرمز خاص بصاحب البزنس فقط.";
+        $("pinInput").value = "";
+        openDash();
+      }else{
+        pinFails++;
+        $("pinInput").value = "";
+        if(pinFails >= 5){
+          pinLockUntil = Date.now() + 60000;
+          pinFails = 0;
+          msg.innerHTML = "🔒 <b>5 محاولات خاطئة</b> — انتظر دقيقة";
+          toast("🔒 محاولات كثيرة — انتظر دقيقة");
+        }else{
+          msg.innerHTML = "❌ رمز غير صحيح (محاولة " + pinFails + " من 5)";
+          toast("⚠️ الرمز غير صحيح");
+        }
+      }
+    })
+    .catch(() => { msg.textContent = "⚠️ المتصفح ما بيدعم التشفير — افتح الموقع عبر https"; });
+}
+function showPinTool(){
+  $("pinToolBox").classList.remove("hide");
+  $("lockBox").classList.add("hide");
+  $("ownerDash").classList.add("hide");
+  window.scrollTo({top:0});
+  setTimeout(() => $("newPin").focus(), 80);
+}
+function hidePinTool(){
+  $("pinToolBox").classList.add("hide");
+  $("newPin").value = "";
+  $("pinLineOut").innerHTML = "";
+  if(sessionStorage.getItem(KEY_UNLOCK) === "1"){
+    $("ownerDash").classList.remove("hide");
+    $("lockBox").classList.add("hide");
+  }else{
+    $("lockBox").classList.remove("hide");
+  }
+}
+let genPinLine = "", genPinRaw = "";
+function makePinLine(){
+  const pin = $("newPin").value.trim();
+  const out = $("pinLineOut");
+  if(pin.length < 4){ out.innerHTML = '<div class="hint" style="color:#b91c1c">اكتب رمزاً من 4 خانات على الأقل</div>'; return; }
+  out.innerHTML = '<div class="hint">⏳ جاري التوليد...</div>';
+  const salt = randSalt();
+  pbkdf2Hex(pin, salt, PIN_LINE.iter).then(hash => {
+    genPinLine = 'const PIN_LINE = { salt: "' + salt + '", iter: ' + PIN_LINE.iter + ', hash: "' + hash + '" };';
+    genPinRaw = pin;
+    out.innerHTML =
+      '<div class="hint" style="margin-top:12px">انسخ السطر واستبدل به سطر <b>PIN_LINE</b> في الملف:</div>' +
+      '<textarea readonly id="pinLineTxt" style="height:auto;min-height:72px;direction:ltr;text-align:left;font-size:12px"></textarea>' +
+      '<div class="tools" style="margin-top:8px">' +
+        '<button class="btn ok tiny" onclick="copyEl(\'pinLineTxt\')">📋 نسخ السطر</button>' +
+        '<button class="btn ghost tiny" onclick="copyText(genPinRaw)">📋 نسخ الرمز نفسه</button>' +
+      '</div>' +
+      '<div class="hint" style="color:#b45309">⚠️ احفظ الرمز بمكان آمن — الملف ما بيخزّنه كنص، ولا يمكن استرجاعه.</div>';
+    $("pinLineTxt").value = genPinLine;
+  });
+}
+function copyEl(id){
+  const el = $(id);
+  el.removeAttribute("readonly");
+  el.select();
+  try{ document.execCommand("copy"); toast("📋 تم النسخ"); }
+  catch(e){ toast("⚠️ انسخه يدوياً"); }
+  el.setAttribute("readonly","readonly");
+}
+function copyText(t){
+  const ta = document.createElement("textarea");
+  ta.value = t;
+  ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.select();
+  try{ document.execCommand("copy"); toast("📋 تم النسخ"); }
+  catch(e){ toast("⚠️ انسخه يدوياً"); }
+  document.body.removeChild(ta);
+}
+function openDash(){
+  sessionStorage.setItem(KEY_UNLOCK, "1");
+  $("lockBox").classList.add("hide");
+  $("ownerDash").classList.remove("hide");
+  renderOwner();
+}
+function lockOwner(){
+  sessionStorage.removeItem(KEY_UNLOCK);
+  $("ownerDash").classList.add("hide");
+  $("pinToolBox").classList.add("hide");
+  $("lockBox").classList.remove("hide");
+  toast("تم الخروج");
+}
+
+/* ═══════════ واجهة الزبون ═══════════ */
+function renderSizeCards(){
+  $("sizeCards").innerHTML = SIZES.map(s => `
+    <div class="size-card ${s === pickedSize ? "on" : ""}" onclick="pickSize('${s}')">
+      <b>${s}</b><span>${SIZE_LABEL[s]}</span>
+    </div>`).join("");
+}
+function pickSize(s){
+  pickedSize = s;
+  renderSizeCards();
+  refreshQtyHint();
+}
+function renderSleeveCards(){
+  $("sleeveCards").innerHTML = SLEEVES.map(s => `
+    <div class="size-card ${s.v === pickedSleeve ? "on" : ""}" onclick="pickSleeve('${s.v}')">
+      <b>${s.e}</b><span>${s.t} — ${fmt(sleevePrice(s.v))}</span>
+    </div>`).join("");
+}
+function pickSleeve(v){
+  pickedSleeve = v === "long" ? "long" : "short";
+  renderSleeveCards();
+  refreshQtyHint();
+}
+function embOn(){ const el = $("cEmbOn"); return !!(el && el.checked); }
+function toggleEmb(){
+  const on = embOn();
+  $("cEmbBox").classList.toggle("hide", !on);
+  if(on) setTimeout(() => $("cEmbName").focus(), 50);
+  refreshQtyHint();
+}
+function stepQty(d){
+  const el = $("cQty");
+  el.value = Math.max(1, (parseInt(el.value,10) || 1) + d);
+  refreshQtyHint();
+}
+function clampQty(){
+  const el = $("cQty");
+  el.value = Math.max(1, parseInt(el.value,10) || 1);
+  refreshQtyHint();
+}
+function refreshQtyHint(){
+  const q = parseInt($("cQty").value,10) || 1;
+  const price = sleevePrice(pickedSleeve);
+  const ef = embOn() ? embFeeOf() : 0;
+  $("qtyHint").textContent = "المجموع المطلوب: " + q + " قطعة — المقاس " + labelOf(pickedSize) + " — " + sleeveLabel(pickedSleeve);
+  $("embPriceHint").textContent = fmt(embFeeOf());
+  $("priceBox").innerHTML = priceBoxHTML(q, price, null, false, ef, pickedSleeve);
+}
+function submitCustomer(){
+  const name = $("cName").value.trim();
+  const phone = $("cPhone").value.trim();
+  const dial = $("cDial").value;
+  const qty = Math.max(1, parseInt($("cQty").value,10) || 1);
+  const note = $("cNote").value.trim();
+
+  if(name.length < 2){ toast("⚠️ اكتب اسمك الكامل"); $("cName").focus(); return; }
+  if(phone.replace(/\D/g,"").length < 6){ toast("⚠️ اكتب رقم واتساب صحيح"); $("cPhone").focus(); return; }
+  if(embOn() && $("cEmbName").value.trim().length < 1){ toast("⚠️ اكتب نص التطريز أو ألغِ الخيار"); $("cEmbName").focus(); return; }
+
+  const sleeve = pickedSleeve;
+  const price = sleevePrice(sleeve);
+  const embFee = embOn() ? embFeeOf() : 0;
+  const embName = embOn() ? $("cEmbName").value.trim() : "";
+  const order = {
+    id: uid(),
+    code: "ORD-" + String(settings.counter).padStart(4,"0"),
+    name, phone, dial,
+    size: pickedSize, sleeve, qty,
+    price,
+    embFee,
+    embName,
+    total: calcTotal(qty, price, embFee),
+    cost: costOf(null, sleeve),
+    note,
+    status: "جديد",
+    source: "customer",
+    date: today(),
+    time: new Date().toTimeString().slice(0,5)
+  };
+  settings.counter = (parseInt(settings.counter,10) || 1) + 1;
+  persistSet();
+
+  orders.unshift(order);
+  myIds.unshift(order.id);
+  persist(); persistMine(); renderOwner(); renderMyOrders();
+  showSuccess(order);
+
+  // نفتح نافذة واتساب مسبقاً حتى ما يحجبها المتصفح بعد المزامنة
+  const sendViaWA = !!settings.ownerPhone;
+  let waWin = null;
+  if(sendViaWA){ try{ waWin = window.open("", "_blank"); }catch(e){ waWin = null; } }
+
+  // نرسل الطلب للسيرفر ليُخزَّن مركزيّاً ويظهر عند صاحب البزنس على أي جهاز
+  push("addOrder", {order: JSON.stringify(order)}, true).then(function(res){
+    if(res && res.order && res.order.code){
+      order.code = res.order.code;
+      persist(); renderMyOrders();
+      const rc = $("rcCode"); if(rc) rc.textContent = order.code;
+    }
+  }).catch(function(){
+    if(API_URL && sendViaWA) toast("⚠️ تعذّر الاتصال — الطلب رح يوصل عبر واتساب");
+  }).then(function(){
+    if(!sendViaWA) return;
+    lastWA = {phone: settings.ownerPhone, text: fill(settings.tplOrder, order)};
+    const url = "https://wa.me/" + waNumber(settings.ownerPhone, settings.prefix) + "?text=" + encodeURIComponent(lastWA.text);
+    if(waWin) waWin.location.href = url; else openWA(lastWA.phone, lastWA.text);
+  });
+}
+function showSuccess(o){
+  $("receipt").innerHTML = `
+    <div>رقم الطلب: <b id="rcCode">${esc(o.code)}</b></div>
+    <div>الاسم: <b>${esc(o.name)}</b></div>
+    <div>الرقم: <b dir="ltr">${esc(phoneFull(o))}</b></div>
+    <div>المقاس: <b>${esc(labelOf(o.size))}</b> — الكم: <b>${esc(sleeveLabel(o.sleeve))}</b> — العدد: <b>${o.qty}</b></div>
+    ${(Number(o.embFee) > 0 || o.embName) ? `<div>🧵 التطريز: <b>${esc(embText(o))}</b></div>` : ""}
+    <div>سعر القطعة: <b>${fmt(o.price)}</b>${savingOf(o.qty, o.price, o.embFee) > 0
+      ? ` <span class="save">وفّرت ${fmt(savingOf(o.qty, o.price, o.embFee))}</span>` : ""}</div>
+    <div>المجموع: <b style="font-size:19px">${fmt(o.total)}</b></div>
+    ${o.note ? `<div>ملاحظات: ${esc(o.note)}</div>` : ""}
+    ${!settings.ownerPhone ? `<div class="hint" style="color:var(--danger)">⚠️ لم يُحدَّد رقم البزنس — أرسل الطلب للإدارة يدوياً</div>` : ""}`;
+  $("orderFormCard").classList.add("hide");
+  $("successCard").classList.remove("hide");
+  window.scrollTo({top:0, behavior:"smooth"});
+  lastWA = {phone: settings.ownerPhone, text: fill(settings.tplOrder, o)};
+}
+function resendWA(){
+  if(!lastWA){ newOrder(); return; }
+  if(!settings.ownerPhone){ toast("⚠️ رقم البزنس غير محدد بالإعدادات"); return; }
+  openWA(lastWA.phone, lastWA.text);
+}
+function copyLast(){
+  if(!lastWA) return;
+  navigator.clipboard.writeText(lastWA.text).then(() => toast("📋 تم النسخ")).catch(() => toast("تعذّر النسخ"));
+}
+function newOrder(){
+  $("cName").value = ""; $("cPhone").value = ""; $("cNote").value = "";
+  $("cQty").value = 1; pickedSize = "M"; pickedSleeve = "short";
+  renderSizeCards(); renderSleeveCards();
+  $("cEmbOn").checked = false; $("cEmbName").value = ""; $("cEmbBox").classList.add("hide");
+  refreshQtyHint();
+  $("successCard").classList.add("hide");
+  $("orderFormCard").classList.remove("hide");
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+function renderMyOrders(){
+  const mine = myIds.map(id => orders.find(o => o.id === id)).filter(Boolean);
+  if(!mine.length){ $("myOrdersCard").classList.add("hide"); return; }
+  $("myOrdersCard").classList.remove("hide");
+  $("myOrdersList").innerHTML = mine.map(o => `
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)">
+      <div>
+        <b>${esc(o.code)}</b> — ${esc(labelOf(o.size))} · ${esc(sleeveLabel(o.sleeve))} × ${o.qty}${o.embName ? " · 🧵 " + esc(o.embName) : ""}
+        <span class="money">${fmt(o.total)}</span>
+        <div class="src">${esc(o.name)} · ${esc(o.date)}</div>
+      </div>
+      <div class="tools">
+        <span class="badge ${STATUS_CLASS[o.status] || ""}">${esc(o.status)}</span>
+        <button class="btn ghost tiny" onclick="resendOrder('${o.id}')">💬 إرسال</button>
+      </div>
+    </div>`).join("");
+}
+function resendOrder(id){
+  const o = orders.find(x => x.id === id); if(!o) return;
+  if(!settings.ownerPhone){ toast("⚠️ رقم البزنس غير محدد"); return; }
+  openWA(settings.ownerPhone, fill(settings.tplOrder, o));
+}
+
+/* ═══════════ واجهة البزنس ═══════════ */
+function visibleOrders(){
+  const q = $("search").value.trim().toLowerCase();
+  const fs = $("filterSize").value;
+  const fst = $("filterStatus").value;
+  const sort = $("sortBy").value;
+
+  let list = orders.filter(o => {
+    const okQ = !q || o.name.toLowerCase().includes(q) || String(o.phone).toLowerCase().includes(q)
+                     || String(o.code).toLowerCase().includes(q);
+    return okQ && (!fs || o.size === fs) && (!fst || o.status === fst);
+  });
+  if(sort === "old")  list = list.slice().reverse();
+  if(sort === "name") list = list.slice().sort((a,b) => a.name.localeCompare(b.name, "ar"));
+  if(sort === "size") list = list.slice().sort((a,b) => SIZES.indexOf(a.size) - SIZES.indexOf(b.size));
+  return list;
+}
+function renderOwner(){
+  renderStats();
+  const list = visibleOrders();
+  $("tbody").innerHTML = list.map((o,i) => `
+    <tr>
+      <td>${i+1}</td>
+      <td><b dir="ltr">${esc(o.code)}</b></td>
+      <td>${esc(o.name)} <div class="src">${o.source === "customer" ? "من الزبون" : "من الإدارة"}</div></td>
+      <td dir="ltr" style="text-align:right">${esc(phoneFull(o))}</td>
+      <td><span class="badge">${esc(o.size)}</span></td>
+      <td><span class="badge">${esc(sleeveLabel(o.sleeve))}</span></td>
+      <td>${(Number(o.embFee) > 0 || o.embName)
+        ? esc(o.embName || "تصميم") + `<div class="src">${fmt(o.embFee)} × ${o.qty} = ${fmt((Number(o.embFee) || 0) * o.qty)}</div>`
+        : "-"}</td>
+      <td><b>${o.qty}</b></td>
+      <td class="money">${fmt(o.price)}</td>
+      <td class="sale">${fmt(o.total)}${savingOf(o.qty, o.price, o.embFee) > 0 ? `<div class="src">خصم ${fmt(savingOf(o.qty, o.price, o.embFee))}</div>` : ""}</td>
+      <td class="prof ${profitOf(o) < 0 ? "neg" : ""}">${fmt(profitOf(o))}<div class="src">جملة ${fmt(costOf(o.cost, o.sleeve))}</div></td>
+      <td><span class="badge ${STATUS_CLASS[o.status] || ""}">${esc(o.status)}</span></td>
+      <td>${esc(o.note || "-")}</td>
+      <td dir="ltr" style="text-align:right">${esc(o.date)}</td>
+      <td class="no-print" style="white-space:nowrap">
+        <button class="btn wa tiny" onclick="waOrder('${o.id}')" title="مراسلة الزبون">💬</button>
+        <button class="btn ok tiny" onclick="advance('${o.id}')" title="الحالة التالية">➡️</button>
+        <button class="btn ghost tiny" onclick="openOrderModal('${o.id}')" title="تعديل">✏️</button>
+        <button class="btn bad tiny" onclick="delOrder('${o.id}')" title="حذف">🗑️</button>
+      </td>
+    </tr>`).join("");
+  $("emptyMsg").classList.toggle("hide", list.length > 0);
+}
+function renderStats(){
+  const total = orders.length;
+  const pieces = orders.reduce((s,o) => s + o.qty, 0);
+  const todayN = orders.filter(o => o.date === today()).length;
+  const pending = orders.filter(o => o.status === "جديد").length;
+  const delivered = orders.filter(o => o.status === "تم التسليم").length;
+
+  const bySize = SIZES.map(s => ({s, n: orders.filter(o => o.size === s).reduce((a,o) => a + o.qty, 0)}));
+
+  const active = orders.filter(o => o.status !== "ملغي");
+  const sales = active.reduce((s,o) => s + (Number(o.total) || 0), 0);
+  const saved = active.reduce((s,o) => s + savingOf(o.qty, o.price, o.embFee), 0);
+  const embTotal = active.reduce((s,o) => s + (Number(o.embFee) || 0) * (Math.max(1, parseInt(o.qty,10) || 1)), 0);
+  const cost = active.reduce((s,o) => s + (Math.max(1, parseInt(o.qty,10) || 1) * costOf(o.cost, o.sleeve)), 0);
+  const profit = active.reduce((s,o) => s + profitOf(o), 0);
+
+  $("statsBox").innerHTML = `
+    <div class="stat"><b>${total}</b><span>كل الطلبات</span></div>
+    <div class="stat"><b>${pieces}</b><span>مجموع القطع</span></div>
+    <div class="stat"><b>${todayN}</b><span>طلبات اليوم</span></div>
+    <div class="stat"><b>${pending}</b><span>طلبات جديدة</span></div>
+    <div class="stat"><b>${delivered}</b><span>تم التسليم</span></div>
+    <div class="stat" style="background:#ecfdf5;border-color:#a7f3d0"><b style="color:#166534">${fmt(sales)}</b><span>إجمالي المطلوب</span></div>
+    <div class="stat" style="background:#fff7ed;border-color:#fed7aa"><b style="color:#9a3412">${fmt(saved)}</b><span>إجمالي الخصومات</span></div>
+    <div class="stat" style="background:#f5f3ff;border-color:#ddd6fe"><b style="color:#6d28d9">${fmt(embTotal)}</b><span>إجمالي التطريز</span></div>
+    <div class="stat" style="background:#fff7ed;border-color:#fed7aa"><b style="color:#9a3412">${fmt(cost)}</b><span>إجمالي التكلفة (الجملة)</span></div>
+    <div class="stat" style="background:#eef2ff;border-color:#c7d2fe"><b style="color:${profit < 0 ? "#b91c1c" : "#15803d"}">${fmt(profit)}</b><span>💰 صافي الربح ${(settings.wholesaleShort || settings.wholesaleLong) ? "" : "(حدد سعر الجملة)"}</span></div>
+    ${bySize.map(x => `<div class="stat"><b>${x.n}</b><span>${SIZE_LABEL[x.s]} (${x.s})</span></div>`).join("")}
+  `;
+}
+function waOrder(id){
+  const o = orders.find(x => x.id === id); if(!o) return;
+  openWA(o.phone, fill(settings.tplReply, o), o.dial);
+}
+function advance(id){
+  const o = orders.find(x => x.id === id); if(!o) return;
+  const i = STATUSES.indexOf(o.status);
+  o.status = STATUSES[(i + 1) % STATUSES.length];
+  persist(); renderOwner(); toast("الحالة: " + o.status);
+  push("setStatus", {id: o.id, status: o.status}, true).catch(function(){});
+}
+function delOrder(id){
+  const o = orders.find(x => x.id === id); if(!o) return;
+  if(!confirm('تأكيد حذف طلب "' + o.name + '" (' + o.code + ') ؟')) return;
+  orders = orders.filter(x => x.id !== id);
+  myIds = myIds.filter(x => x !== id);
+  persist(); persistMine(); renderOwner(); renderMyOrders(); toast("تم الحذف");
+  push("deleteOrder", {id: id}, true).catch(function(){});
+}
+function clearAll(){
+  if(!orders.length){ toast("السجل فارغ"); return; }
+  if(!confirm("سيتم حذف كل الطلبات (" + orders.length + ") نهائياً. متابعة؟")) return;
+  orders = []; myIds = [];
+  persist(); persistMine(); renderOwner(); renderMyOrders(); toast("تم حذف كل الطلبات");
+  push("clearOrders", {}, true).catch(function(){});
+}
+
+/* ═══════════ نافذة الطلب ═══════════ */
+function openOrderModal(id){
+  editingId = id || null;
+  const o = id ? orders.find(x => x.id === id) : null;
+  $("modalTitle").textContent = o ? "✏️ تعديل الطلب " + o.code : "➕ طلب جديد";
+  $("mName").value = o ? o.name : "";
+  $("mDial").value = o && o.dial ? o.dial : ($("cDial") ? $("cDial").value : "970");
+  $("mPhone").value = o ? o.phone : "";
+  $("mSize").value = o ? o.size : "M";
+  $("mSleeve").value = o ? o.sleeve : "short";
+  $("mQty").value = o ? o.qty : 1;
+  $("mPrice").value = o ? o.price : sleevePrice("short");
+  const hasEmb = o ? (Number(o.embFee) > 0 || !!o.embName) : false;
+  $("mEmbOn").checked = hasEmb;
+  $("mEmbName").value = o ? (o.embName || "") : "";
+  $("mEmbFee").value = o ? (Number(o.embFee) || 0) : embFeeOf();
+  $("mStatus").value = o ? o.status : "جديد";
+  $("mNote").value = o ? o.note : "";
+  updateModalTotal();
+  $("modalOverlay").classList.remove("hide");
+  setTimeout(() => $("mName").focus(), 80);
+}
+function syncModalPrice(){
+  // عند تغيير نوع الكم نقترح سعره تلقائياً، ويبقى السعر قابلاً للتعديل يدوياً
+  $("mPrice").value = sleevePrice($("mSleeve").value);
+  updateModalTotal();
+}
+function updateModalTotal(){
+  const price = $("mPrice").value !== "" ? Number($("mPrice").value) : sleevePrice($("mSleeve").value);
+  const ef = $("mEmbOn").checked ? Math.max(0, Number($("mEmbFee").value) || 0) : 0;
+  $("modalTotal").innerHTML = priceBoxHTML($("mQty").value, price, null, true, ef, $("mSleeve").value);
+}
+function closeModal(){ $("modalOverlay").classList.add("hide"); editingId = null; }
+function saveModal(){
+  const name = $("mName").value.trim();
+  const phone = $("mPhone").value.trim();
+  if(!name || !phone){ toast("⚠️ الاسم والرقم مطلوبان"); return; }
+  const qty = Math.max(1, parseInt($("mQty").value,10) || 1);
+  const current = editingId ? orders.find(x => x.id === editingId) : null;
+  const sleeve = $("mSleeve").value === "long" ? "long" : "short";
+  const price = $("mPrice").value !== "" ? Math.max(0, Number($("mPrice").value) || 0) : sleevePrice(sleeve);
+  const embFee = $("mEmbOn").checked ? Math.max(0, Number($("mEmbFee").value) || 0) : 0;
+  const embName = $("mEmbOn").checked ? $("mEmbName").value.trim() : "";
+  const data = {
+    name, phone,
+    dial: $("mDial").value,
+    size: $("mSize").value,
+    sleeve,
+    qty,
+    price,
+    embFee,
+    embName,
+    total: calcTotal(qty, price, embFee),
+    cost: costOf(null, sleeve),
+    status: $("mStatus").value,
+    note: $("mNote").value.trim()
+  };
+  if(editingId){
+    const o = orders.find(x => x.id === editingId);
+    Object.assign(o, data);
+    toast("✅ تم تعديل الطلب");
+    push("updateOrder", {order: JSON.stringify(o)}, true).catch(function(){});
+  }else{
+    const no = Object.assign({
+      id: uid(),
+      code: "ORD-" + String(settings.counter).padStart(4,"0"),
+      source: "owner",
+      date: today(),
+      time: new Date().toTimeString().slice(0,5)
+    }, data);
+    orders.unshift(no);
+    settings.counter = (parseInt(settings.counter,10) || 1) + 1;
+    persistSet();
+    toast("✅ تم إضافة الطلب");
+    push("addOrder", {order: JSON.stringify(no)}, true).then(function(res){
+      if(res && res.order && res.order.code){ no.code = res.order.code; persist(); renderOwner(); }
+    }).catch(function(){});
+  }
+  persist(); closeModal(); renderOwner(); renderMyOrders();
+}
+$("modalOverlay").addEventListener("click", e => { if(e.target.id === "modalOverlay") closeModal(); });
+
+/* ═══════════ الإعدادات ═══════════ */
+function toggleSettings(){ $("settingsCard").classList.toggle("hide"); }
+function renderSettings(){
+  $("setBiz").value = settings.biz;
+  $("setOwnerPhone").value = settings.ownerPhone;
+  $("setPrefix").value = settings.prefix;
+  $("setPrice").value = settings.price;
+  $("setPriceLong").value = settings.priceLong;
+  $("setEmbPrice").value = settings.embPrice;
+  $("setWholesaleShort").value = settings.wholesaleShort;
+  $("setWholesaleLong").value = settings.wholesaleLong;
+  $("setEmbWholesale").value = settings.embWholesale;
+  $("setDiscount").value = settings.discountPct;
+  $("setDiscMin").value = settings.discountMin;
+  $("setTplOrder").value = settings.tplOrder;
+  $("setTplReply").value = settings.tplReply;
+
+  $("topBiz").textContent = settings.biz;
+  $("heroTitle").textContent = "أهلاً وسهلاً في " + settings.biz + " 👋";
+  $("bizPhoneLabel").textContent = settings.ownerPhone || "غير محدد";
+  document.title = IS_ADMIN ? (settings.biz + " — لوحة البزنس") : settings.biz;
+  renderSleeveCards();
+  refreshQtyHint();
+  if(!$("modalOverlay").classList.contains("hide")) updateModalTotal();
+}
+function saveSettings(){
+  settings.biz = $("setBiz").value.trim() || DEFAULT_SET.biz;
+  settings.ownerPhone = $("setOwnerPhone").value.trim();
+  settings.prefix = $("setPrefix").value.trim();
+  settings.price = Math.max(0, Number($("setPrice").value) || 0);
+  settings.priceLong = Math.max(0, Number($("setPriceLong").value) || 0);
+  settings.embPrice = Math.max(0, Number($("setEmbPrice").value) || 0);
+  settings.wholesaleShort = Math.max(0, Number($("setWholesaleShort").value) || 0);
+  settings.wholesaleLong = Math.max(0, Number($("setWholesaleLong").value) || 0);
+  settings.embWholesale = Math.max(0, Number($("setEmbWholesale").value) || 0);
+  settings.discountPct = Math.min(90, Math.max(0, Number($("setDiscount").value) || 0));
+  settings.discountMin = Math.max(2, parseInt($("setDiscMin").value,10) || 2);
+  settings.tplOrder = $("setTplOrder").value;
+  settings.tplReply = $("setTplReply").value;
+  persistSet(); renderSettings();
+  if(API_URL){
+    push("saveSettings", {settings: JSON.stringify(settings)}, true).then(function(){
+      toast("💾 تم الحفظ — وبتظهر على كل الأجهزة");
+    }).catch(function(){ toast("💾 انحفظ على هذا الجهاز فقط"); });
+  }else{
+    toast("💾 تم الحفظ");
+  }
+}
+function resetSettings(){
+  const keep = {counter: settings.counter};
+  settings = Object.assign({}, DEFAULT_SET, keep);
+  persistSet(); renderSettings(); toast("تم استرجاع الافتراضي");
+  push("saveSettings", {settings: JSON.stringify(settings)}, true).catch(function(){});
+}
+
+/* ═══════════ الملخّص والتصدير ═══════════ */
+function buildSummary(){
+  const list = visibleOrders();
+  if(!list.length){ toast("لا يوجد طلبات"); return ""; }
+  const pieces = list.reduce((s,o) => s + o.qty, 0);
+  const bySize = SIZES.map(s => ({s, n: list.filter(o => o.size === s).reduce((a,o) => a + o.qty, 0)}))
+                      .filter(x => x.n > 0)
+                      .map(x => "• " + SIZE_LABEL[x.s] + " (" + x.s + "): " + x.n).join("\n");
+  const lines = list.map((o,i) =>
+    (i+1) + ") " + o.code + " | " + o.name + " | " + phoneFull(o) + " | " + o.size + " | " + sleeveLabel(o.sleeve) +
+    " | " + (o.embName ? "تطريز:" + o.embName : "-") + " | " + o.qty + " | " +
+    fmt(o.total) + " | " + o.status
+  ).join("\n");
+
+  const sales = list.filter(o => o.status !== "ملغي").reduce((s,o) => s + (Number(o.total) || 0), 0);
+  const saved = list.reduce((s,o) => s + savingOf(o.qty, o.price, o.embFee), 0);
+  const active = list.filter(o => o.status !== "ملغي");
+  const cost = active.reduce((s,o) => s + (Math.max(1, parseInt(o.qty,10) || 1) * costOf(o.cost, o.sleeve)), 0);
+  const profit = active.reduce((s,o) => s + profitOf(o), 0);
+
+  const txt =
+`📦 ملخّص طلبات ${settings.biz}
+التاريخ: ${today()}
+عدد الطلبات: ${list.length}
+مجموع القطع: ${pieces}
+سعر الكم القصير: ${fmt(settings.price)} | الكم الطويل: ${fmt(settings.priceLong)} | التطريز/قطعة: ${fmt(settings.embPrice)} | سعر الجملة (قصير/طويل): ${fmt(settings.wholesaleShort)}/${fmt(settings.wholesaleLong)}
+إجمالي المطلوب: ${fmt(sales)} (بدون الطلبات الملغاة)
+إجمالي الخصومات: ${fmt(saved)}
+إجمالي التكلفة: ${fmt(cost)}
+💰 صافي الربح: ${fmt(profit)}
+
+توزيع المقاسات:
+${bySize}
+
+التفاصيل:
+${lines}`;
+  $("summaryOut").value = txt;
+  toast("تم توليد الملخّص");
+  return txt;
+}
+function copySummary(){
+  const txt = $("summaryOut").value.trim() || buildSummary();
+  if(!txt) return;
+  navigator.clipboard.writeText(txt).then(() => toast("📋 تم النسخ")).catch(() => toast("تعذّر النسخ"));
+}
+function exportCSV(){
+  const list = visibleOrders();
+  if(!list.length){ toast("لا يوجد بيانات للتصدير"); return; }
+  const rows = [["#","رقم الطلب","اسم الزبون","رقم الزبون","المقاس","نوع الكم","تطريز","سعر التطريز","العدد","سعر القطعة","سعر الجملة","المجموع","الخصم","الربح الصافي","الحالة","ملاحظات","التاريخ","المصدر"]];
+  list.forEach((o,i) => rows.push([i+1, o.code, o.name, phoneFull(o), o.size, sleeveLabel(o.sleeve),
+    o.embName || "", Number(o.embFee) || 0, o.qty,
+    priceOf(o.price), costOf(o.cost, o.sleeve), o.total, savingOf(o.qty, o.price, o.embFee), profitOf(o),
+    o.status, o.note || "", o.date,
+    o.source === "customer" ? "الزبون" : "الإدارة"]));
+  const pieces = list.reduce((s,o) => s + o.qty, 0);
+  const active = list.filter(o => o.status !== "ملغي");
+  const sales = active.reduce((s,o) => s + (Number(o.total) || 0), 0);
+  const saved = list.reduce((s,o) => s + savingOf(o.qty, o.price, o.embFee), 0);
+  const cost = active.reduce((s,o) => s + (Math.max(1, parseInt(o.qty,10) || 1) * costOf(o.cost, o.sleeve)), 0);
+  const profit = active.reduce((s,o) => s + profitOf(o), 0);
+  rows.push([]);
+  rows.push(["","المجموع","","","","","","", pieces, "", "", sales, saved, profit, "","","",""]);
+  SIZES.forEach(s => {
+    const n = list.filter(o => o.size === s).reduce((a,o) => a + o.qty, 0);
+    if(n > 0) rows.push(["", SIZE_LABEL[s] + " (" + s + ")","","","","","","", n,"","","","","","","","",""]);
+  });
+  const csv = rows.map(r => r.map(c => '"' + String(c==null?"":c).replace(/"/g,'""') + '"').join(",")).join("\r\n");
+  const blob = new Blob(["\uFEFF" + csv], {type:"text/csv;charset=utf-8;"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "طلبات-الملابس-الطبية-" + today() + ".csv";
+  a.click();
+  URL.revokeObjectURL(a.href);
+  toast("📥 تم التصدير");
+}
+
+/* ═══════════ التشغيل ═══════════ */
+(function init(){
+  load();
+  renderSizeCards();
+  renderSleeveCards();
+  $("filterSize").innerHTML = `<option value="">كل المقاسات</option>` +
+    SIZES.map(s => `<option value="${s}">${SIZE_LABEL[s]} (${s})</option>`).join("");
+  $("mSize").innerHTML = SIZES.map(s => `<option value="${s}">${SIZE_LABEL[s]} (${s})</option>`).join("");
+  $("mSleeve").innerHTML = SLEEVES.map(s => `<option value="${s.v}">${s.t} — ${fmt(sleevePrice(s.v))}</option>`).join("");
+  renderSettings();
+  refreshQtyHint();
+  renderOwner();
+  renderMyOrders();
+  renderSync();
+  // فصل الصفحتين: رابط الزبون = واجهة الزبون فقط، ورابط البزنس (?admin=1) = لوحة البزنس
+  switchView(IS_ADMIN ? "owner" : "customer");
+  document.title = IS_ADMIN ? (settings.biz + " — لوحة البزنس") : settings.biz;
+  // سحب البيانات من السيرفر المركزي + تشغيل التحديث الدوري
+  if(API_URL){
+    pullState().catch(function(){ toast("⚠️ تعذّر الاتصال بالسيرفر — التطبيق يعمل محلياً"); });
+    startPolling();
+  }
+})();
+
+/* تحديث تلقائي إذا أضاف الزبون طلباً من نافذة أخرى */
+window.addEventListener("storage", e => {
+  if(e.key === KEY_ORDERS){
+    load();
+    renderOwner();
+    renderMyOrders();
+  }
+});
+</script>
+</body>
+</html>
